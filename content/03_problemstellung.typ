@@ -1,10 +1,9 @@
 = Problemstellung
 
-Leiten Sie aus Einleitung und verwandten Arbeiten die konkrete Problemstellung ab. Beschreiben Sie präzise, welches Problem gelöst, untersucht oder verbessert werden soll.
+// ENTWURF (Claude, 25.11.2026) – leitet aus Kapitel 2 ab, nimmt die Lösung (Solardach, Webanwendung) bewusst nicht vorweg.
 
-Die Problemstellung sollte klar abgegrenzt sein und keine Lösung vorwegnehmen.
+Wer gekühlte Ware wie Getränke oder Eis an wechselnden Orten verkaufen möchte, etwa ein Verein auf einem Stadtteilfest oder eine kleine Initiative auf einem Markt, muss die Ware über mehrere Stunden kühl halten. Die bestehenden Möglichkeiten passen dafür nur eingeschränkt. Kühlanhänger für Pkw setzen ein Auto und einen Stromanschluss voraus @boeckmann_kk2513. Gekühlte Fahrräder und Fahrradanhänger sind zwar deutlich kleiner, werden aber nur zum Kauf angeboten, kosten mehrere tausend Euro und müssen vor dem Einsatz am Netz geladen werden @pellenc_kryole @pe_trailersmall. Für Nutzer, die nur gelegentlich verkaufen, lohnt sich ein eigenes Fahrzeug kaum, und ein Angebot zum Mieten fehlt.
 
-Mögliche Leitfragen:
-- Welches konkrete Problem besteht?
-- Wen betrifft das Problem?
-- Welche Einschränkungen, Anforderungen oder Randbedingungen gibt es?
+Das Problem betrifft damit zwei Seiten. Auf der einen stehen die Mieter, die für einen begrenzten Zeitraum eine gekühlte Verkaufsmöglichkeit brauchen, ohne selbst ein Fahrzeug oder einen Stromanschluss mitzubringen. Auf der anderen steht ein Betreiber, der mehrere solcher Fahrzeuge an verschiedenen Standorten bereitstellt und deren Verfügbarkeit, Buchungen und Mietgebühren verwalten muss. Bestehende Verleihsoftware ist auf das kostenlose Ausleihen ausgelegt und bildet Gebühren nicht ab @commonsbooking_wp.
+
+Dabei gelten mehrere Randbedingungen. An den Verkaufsorten, etwa auf Festplätzen oder in Parks, steht häufig kein Stromanschluss zur Verfügung, sodass die Kühlung einen ganzen Verkaufstag lang ohne Netz auskommen muss. Das Fahrzeug soll von einem gewöhnlichen Fahrrad gezogen werden können, was Gewicht und Abmessungen begrenzt. Hinzu kommen die rechtlichen Anforderungen an Fahrradanhänger, insbesondere an Beleuchtung und Ausstattung @stvzo[§§ 63a, 67a], sowie die Vorgabe der DIN EN 17860-7, dass Anhänger mit mehr als 100 kg Gesamtmasse eine Auflaufbremse benötigen @din_en_17860_7[Abschn. 5.8.1]. Schließlich steht für den Prototyp nur ein begrenztes Budget zur Verfügung. // OFFEN: Budget beziffern, falls bekannt
