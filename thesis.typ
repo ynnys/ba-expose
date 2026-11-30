@@ -5,6 +5,9 @@
 #set document(title: metadata.thesis.title, author: metadata.author.name)
 #show: proposal.with(metadata, bib_path: "/thesis.bib")
 
+// Verweise auf Hauptkapitel als "Kapitel" statt "Abschnitt" beschriften
+#show heading.where(level: 1): set heading(supplement: [Kapitel])
+
 // =============================================================================
 // =============================== Front matter ================================
 // =============================================================================
