@@ -1,6 +1,6 @@
 = Ziel der Arbeit <ziel>
 
-Aus der oben genannten Problemstellung wird im Folgenden das Ziel der Arbeit hergeleitet und in einzelne Teilziele unterteilt.
+Aus der in @problem beschriebenen Lücke ergibt sich ein Ziel, das Hardware und Software verbindet: ein Kühlanhänger, der ohne Stromnetz auskommt, und eine Anwendung, über die er vermietet wird.
 
 == Hauptziel
 
@@ -10,7 +10,7 @@ Am Ende der Arbeit liegen ein fahrbereiter Prototyp, eine lauffähige Webanwendu
 
 == Teilziele
 
-Die Vorgehenweise zur Lösungsfindung in den einzelnen Bereichen der Arbeit wird im Folgenden erläutert.
+Das Hauptziel gliedert sich in zwei Stränge, die weitgehend unabhängig voneinander bearbeitet werden und erst bei der Erprobung zusammenkommen. Beide folgen demselben Ablauf aus Anforderungen, Konzept, Umsetzung und Test.
 
 === Anhänger
 
