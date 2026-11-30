@@ -2,7 +2,7 @@
 
 Stand: 30.11.2026
 
-Teil A wurde bereits per Mail gestellt (Antwort ausstehend). Teil B wird zusammen mit dem ersten Entwurf des Exposés gestellt. Wenn Antworten kommen, hier eintragen und die vorläufigen Annahmen im Exposé anpassen.
+Teil A wurde bereits per Mail gestellt (Antwort ausstehend); im Entwurf des Exposés sind dafür Annahmen getroffen, die in der nächsten Mail genannt werden. Teil B wird zusammen mit dem ersten Entwurf des Exposés gestellt. Wenn Antworten kommen, hier eintragen und die vorläufigen Annahmen im Exposé anpassen.
 
 ---
 
@@ -64,25 +64,13 @@ Es gibt Kühlboxen mit eingebautem Akku. Offen ist, ob dann noch ein separater A
 
 ## Teil B: mit dem ersten Entwurf stellen
 
-### B1. Anhang im Exposé
-
-Für das Konzept wäre eine grobe Teileliste (item24-Profile, Kühlschrank, Akku, Solarmodul) hilfreich. Die Exposé-Vorlage hat aber keinen Anhang.
-
-**Frage:** Darf das Exposé einen Anhang (z. B. Teileliste) enthalten, und zählt er zu den 5–6 Seiten?
-
-### B2. Detailtiefe des Konzepts im Exposé
-
-Das Exposé soll beschreiben, was gemacht wird und wie vorgegangen wird, nicht die fertige Lösung. Offen ist, wie genau das Konzept schon sein soll, z. B. eine grobe Energieabschätzung, eine Skizze des Anhängers oder eine erste Architektur der Webanwendung.
-
-**Frage:** Wie detailliert soll das Konzept im Exposé sein? Reicht eine grobe Machbarkeitsabschätzung, und werden offene technische Fragen (z. B. Gewichtsgrenze und Bremse, Wahl der Kühlung) als Teilziele der Arbeit formuliert?
-
-### B3. Budget für den Prototyp
+### B1. Budget für den Prototyp
 
 Für den Prototyp fallen Kosten für Rahmen (Aluminium-Systemprofile), Räder und Kupplung, Kühlgerät, Akku, Solarmodul, Laderegler und Beleuchtung an. Wie hoch das Budget ist und wer die Kosten trägt, ist noch offen. Davon hängen unter anderem die Wahl des Kühlgeräts und die Größe von Akku und Solarmodul ab. Im Exposé steht bisher nur „begrenztes Budget“ (Kapitel 3).
 
 **Frage:** Welches Budget steht für den Prototyp zur Verfügung, und über welchen Weg werden die Teile bestellt bzw. abgerechnet?
 
-### B4. Titel der Arbeit
+### B2. Titel der Arbeit
 
 Auf der Titelseite steht bisher nur der Platzhalter „Exposé“. Mögliche Arbeitstitel:
 
