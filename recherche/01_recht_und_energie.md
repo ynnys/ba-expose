@@ -249,6 +249,30 @@ Direkte Abfrage: [PVGIS-API-Aufruf](https://re.jrc.ec.europa.eu/api/v5_2/PVcalc?
 - **Speicher:** Ein Tag Autonomie ohne Sonne bei ca. 0,8 kWh Verbrauch → mit LiFePO4 (ca. 90 % nutzbar) etwa **0,9–1 kWh**, also ein 12,8-V-Akku mit **70–100 Ah**.
 - **Gewicht:** Kühlbox (CFX3 35 ca. 18 kg) + Akku (~10 kg) + starres 300-Wp-Modul (~15 kg) + Rahmen aus Profil 8 + Räder + Ware → sehr wahrscheinlich **deutlich über 40–50 kg**. Damit werden die offenen Punkte aus 1.3 (Bremse, Anhängelast des Zugrads) wichtig. Leichte, flexible Solarmodule wären eine Option, um Gewicht zu sparen.
 
+### 2.4 PVGIS-Simulation ohne Netz (netzunabhängige Anlage)
+
+Berechnet am 23.11.2026, im Exposé (Kapitel 4.2.1) als Machbarkeitsabschätzung verwendet. Quelle: PVGIS 5.2, Werkzeug „Off-grid“ (**A**). Aufruf der Schnittstelle:
+`https://re.jrc.ec.europa.eu/api/v5_2/SHScalc?lat=48.37&lon=10.90&peakpower=300&batterysize=1280&cutoff=10&consumptionday=800&angle=0&aspect=0&outputformat=json`
+
+**Eingaben:** Augsburg (48,37° N / 10,90° E), Strahlungsdaten PVGIS-SARAH2 2005–2020, Modul 300 Wp waagerecht, Akku 1280 Wh (12,8 V × 100 Ah LiFePO4), Entladegrenze 10 %, Verbrauch 800 Wh/Tag rund um die Uhr, Standard-Verbrauchsprofil von PVGIS.
+
+| Monat | genutzter Strom pro Tag | Tage mit leerem Akku | Tage mit vollem Akku | verlorener Strom pro Tag |
+|---|---|---|---|---|
+| Jan | 199 Wh | 100 % | 0 % | 0 Wh |
+| Feb | 337 Wh | 100 % | 0 % | 0 Wh |
+| Mär | 579 Wh | 75 % | 6 % | 13 Wh |
+| Apr | 746 Wh | 27 % | 45 % | 173 Wh |
+| Mai | 763 Wh | 18 % | 56 % | 255 Wh |
+| Jun | 784 Wh | 8 % | 69 % | 370 Wh |
+| Jul | 789 Wh | 4 % | 73 % | 392 Wh |
+| Aug | 784 Wh | 10 % | 60 % | 234 Wh |
+| Sep | 686 Wh | 39 % | 25 % | 59 Wh |
+| Okt | 466 Wh | 93 % | 1 % | 1 Wh |
+| Nov | 248 Wh | 100 % | 0 % | 0 Wh |
+| Dez | 178 Wh | 100 % | 0 % | 0 Wh |
+
+**Einordnung (eigene Bewertung):** Juni bis August reicht der Strom an mindestens 90 % der Tage; April, Mai und September an 61–82 %; Oktober bis März kein zuverlässiger Betrieb ohne Netz. Im Sommer geht viel Strom verloren, weil der Akku voll ist; der Engpass ist also das Überbrücken trüber Tage, nicht die Dachleistung. Ein größerer Akku oder ein geringerer Verbrauch verbessern die Sommerwerte. Einschränkungen: 24-h-Betrieb angenommen (bei Laden über Nacht deutlich besser), Standard-Verbrauchsprofil statt gleichmäßiger Kühlschranklast, keine Verschattung, keine Erwärmung des Gehäuses. **Die Werte ändern sich mit Solarmodul, Akku und Kühlgerät; in der BA mit den tatsächlich gewählten Komponenten neu rechnen.**
+
 ---
 
 ## 3. Teileliste item24 (erste Werte)
