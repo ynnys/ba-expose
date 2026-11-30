@@ -1,4 +1,4 @@
-= Ziel der Arbeit
+= Ziel der Arbeit <ziel>
 
 // ENTWURF (Claude, 23.11.2026) – Quellen fehlen noch, siehe Kommentare "QUELLE:".
 // Vorläufige Annahmen bis zur Klärung mit dem Betreuer (fragen_betreuer.md):

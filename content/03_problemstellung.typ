@@ -1,4 +1,4 @@
-= Problemstellung
+= Problemstellung <problem>
 
 // ENTWURF (Claude, 25.11.2026) – leitet aus Kapitel 2 ab, nimmt die Lösung (Solardach, Webanwendung) bewusst nicht vorweg.
 

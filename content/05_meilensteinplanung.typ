@@ -1,4 +1,4 @@
-= Meilensteinplanung
+= Meilensteinplanung <meilensteine>
 
 // ENTWURF (Claude, 30.11.2026) – Bearbeitungszeit 2 Monate (8 Wochen), Start noch offen, daher in relativen Wochen ab Anmeldung.
 

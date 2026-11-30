@@ -1,4 +1,4 @@
-= Verwandte Arbeiten
+= Verwandte Arbeiten <verwandte>
 
 // ENTWURF (Claude, 25.11.2026) – Grundlage: recherche/03_verwandte_arbeiten.md.
 // Quellen am 25.11.2026 in thesis.bib eingetragen und zitiert; "QUELLE:"-Kommentare bleiben zur Orientierung.
