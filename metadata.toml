@@ -12,9 +12,9 @@ phone = ""
 signature_place = "Augsburg"
 
 [thesis]
-title = "Exposé"
+title = "Konzeption und prototypische Umsetzung eines solarbetriebenen Fahrrad-Kühlanhängers mit Vermietungsplattform"
 # Subtitle or working title (shown in gray below the title; leave empty to hide)
-subtitle = ""
+subtitle = "Expose zur Bachelorarbeit"
 # Shown as "Dokumenttyp" on the title page
 type = "Exposé"
 

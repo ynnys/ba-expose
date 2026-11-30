@@ -1,6 +1,5 @@
 = Meilensteinplanung <meilensteine>
 
-// ENTWURF (Claude, 30.11.2026) – Bearbeitungszeit 2 Monate (8 Wochen), Start noch offen, daher in relativen Wochen ab Anmeldung.
 
 Für die Bearbeitung stehen ab der Anmeldung acht Wochen zur Verfügung. Da Anhänger und Webanwendung weitgehend unabhängig voneinander entstehen, laufen beide Stränge teilweise parallel. Die Teile für den Prototyp werden bereits am Ende der zweiten Woche bestellt, damit die Lieferzeit für die Konzeption der Webanwendung genutzt werden kann. @tab:meilensteine zeigt die geplanten Meilensteine.
 

@@ -1,17 +1,19 @@
 = Ziel der Arbeit <ziel>
 
-// ENTWURF (Claude, 23.11.2026, erweitert 30.11.2026 nach Protokoll protokolle/2026-10-06_betreuer.md) – Quellen in thesis.bib, "QUELLE:"-Kommentare zur Orientierung.
-// Vorläufige Annahmen bis zur Klärung mit dem Betreuer (fragen_betreuer.md):
-// betreuter Betrieb, keine Online-Zahlung in der Webanwendung.
+Aus der oben genannten Problemstellung wird im Folgenden das Ziel der Arbeit hergeleitet und in einzelne Teilziele unterteilt.
 
 == Hauptziel
+
 Ziel der Arbeit ist die Entwicklung eines solarbetriebenen Kühlanhängers für Fahrräder als Prototyp sowie einer Webanwendung, über die solche Anhänger an festen Standorten angeboten, gebucht und verwaltet werden können. Der Anhänger soll gekühlte Ware während eines Verkaufstages ohne Netzanschluss bereithalten und von einem handelsüblichen Fahrrad gezogen werden können. Die Webanwendung soll nicht nur für den Prototyp, sondern für eine Flotte mehrerer Anhänger ausgelegt sein.
 
 Am Ende der Arbeit liegen ein fahrbereiter Prototyp, eine lauffähige Webanwendung sowie eine Dokumentation von Konzept, Umsetzung und Erprobung vor.
 
 == Teilziele
 
+Die Vorgehenweise zur Lösungsfindung in den einzelnen Bereichen der Arbeit wird im Folgenden erläutert.
+
 === Anhänger
+
 Am Anfang steht die Ermittlung der rechtlichen und technischen Anforderungen an den Anhänger. Grundlage dafür sind insbesondere §§ 63a und 67a StVZO @stvzo // QUELLE: StVZO
 sowie DIN EN 17860-7, die für Lastenanhänger bis 600 kg den Stand der Technik beschreibt @din_en_17860_7. // QUELLE: DIN EN 17860-7
 Daraus entsteht ein Anforderungskatalog, gegen den der Prototyp später geprüft wird.
@@ -28,6 +30,7 @@ Besondere Aufmerksamkeit gilt der Verbindung zum Fahrrad. Für die Kupplung wird
 Schließlich wird der Prototyp aufgebaut und in einem Feldtest erprobt. Dabei werden Innentemperatur, Solarertrag und Ladezustand des Speichers über einen Verkaufstag gemessen. Zusätzlich werden die Anforderungen der Norm geprüft, die sich ohne Prüfstand nachweisen lassen, etwa die Feststellfunktion an 16 % Gefälle und die statische Kippstabilität @din_en_17860_7[Abschn. 5.9, 5.10].
 
 === Webanwendung
+
 Die Webanwendung wird von den Anwendungsfällen her entwickelt. Zunächst werden deshalb die Stakeholder bestimmt. Im Mittelpunkt stehen die Mieter, etwa Vereine, Initiativen oder kleine Verkäufer, die einen Anhänger gegen eine Gebühr mieten und aus ihm selbst verkaufen, sodass der Erlös bei ihnen bleibt. Ihnen gegenüber steht der Betreiber, dem die Anhänger gehören und der sie vermietet, Standorte und Preise festlegt und die Buchungen verwaltet. Hinzu kommen die Standorte, an denen die Anhänger abgestellt und übergeben werden, sowie die Kundschaft am Anhänger, die mit der Anwendung selbst nicht in Berührung kommt.
 
 Aus den Stakeholdern werden die Rollen und ihre Berechtigungen abgeleitet, also wer welche Daten sehen und ändern darf. Besucher ohne Konto sehen die Standorte, die verfügbaren Anhänger und die Preise. Registrierte Mieter können darüber hinaus Buchungen anfragen und ihre eigenen Buchungen und Dokumente einsehen. Der Betreiber verwaltet als Administrator Anhänger, Standorte, Preise und Nutzer, bestätigt oder lehnt Buchungen ab und hat Zugriff auf alle Daten. Ob die Standorte eine eigene Rolle erhalten, etwa um Übergaben zu bestätigen, wird in der Anforderungsanalyse entschieden.
@@ -37,6 +40,7 @@ Auf dieser Grundlage wird die Webanwendung umgesetzt. Kern ist ein Buchungssyste
 Zuletzt wird die Webanwendung auf einem Server bereitgestellt, entweder auf einer virtuellen Maschine im Rechenzentrum der Hochschule oder bei einem Webhoster. Die zentralen Abläufe, also Registrierung, Buchung und Bestätigung, werden mit automatisierten Tests abgedeckt.
 
 == Abgrenzung
+
 Da in der Arbeit nur ein Prototyp entsteht, entfallen eine vollständige Prüfung nach DIN EN 17860-7 mit Dauerprüfungen am Prüfstand sowie eine Zertifizierung des Anhängers. Ebenso sind weder eine Serienfertigung noch ein elektrischer Hilfsantrieb vorgesehen.
 
 Auf Seiten der Software wird keine native App entwickelt; stattdessen entsteht eine Webanwendung, die auch auf Smartphones nutzbar ist. Die Mietzahlung wickelt die Anwendung nicht selbst ab: Sie zeigt die Preise an, abgerechnet wird außerhalb der Anwendung.
