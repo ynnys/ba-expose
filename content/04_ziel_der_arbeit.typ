@@ -16,7 +16,7 @@ Am Anfang steht die Ermittlung der rechtlichen und technischen Anforderungen an 
 sowie DIN EN 17860-7, die für Lastenanhänger bis 600 kg den Stand der Technik beschreibt @din_en_17860_7. // QUELLE: DIN EN 17860-7
 Daraus entsteht ein Anforderungskatalog, gegen den der Prototyp später geprüft wird.
 
-Darauf aufbauend wird das Energiesystem ausgelegt. Aus dem Verbrauch des Kühlgeräts und dem Solarertrag am Standort Augsburg // QUELLE: PVGIS
+Darauf aufbauend wird das Energiesystem ausgelegt. Aus dem Verbrauch des Kühlgeräts und dem Solarertrag am Standort Augsburg @pvgis // QUELLE: PVGIS
 werden die Leistung des Solardachs und die Kapazität des Speichers bestimmt, und es wird ein geeignetes Kühlgerät ausgewählt. Als Kriterium gilt, dass die Kühlung an einem Sommertag einen Verkaufstag von acht Stunden ohne Netzanschluss überbrücken muss.
 
 Anschließend wird der Anhänger konstruiert. Der Aufbau basiert auf Aluminium-Systemprofilen und ist höchstens 1000 mm breit, damit vorne keine Leuchte vorgeschrieben ist @stvzo[§ 67a] und Radwege nutzbar bleiben. Zur Konstruktion gehören außerdem Kupplung und Deichsel, Beleuchtung, eine Feststellfunktion, eine Sicherung gegen Diebstahl beim Abstellen sowie Werbeflächen. Eine Gewichtsbilanz entscheidet, ob der Anhänger unter der Grenze von 100 kg Gesamtmasse bleibt, ab der DIN EN 17860-7 eine Auflaufbremse verlangt @din_en_17860_7[Abschn. 5.8.1], oder ob eine solche Bremse vorgesehen wird.
